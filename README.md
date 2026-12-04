@@ -26,6 +26,12 @@ bun run build
 
 The generated `preview.html` is intentionally ignored; edit `src/preview.html` and `src/main.ts` instead.
 
+## 致谢
+
+语法高亮使用 chroma v2（MIT）：https://github.com/alecthomas/chroma ，正则引擎 regexp2（MIT）：https://github.com/dlclark/regexp2 。CSS、YAML、JavaScript 与 TypeScript 的排版使用包内 Prettier 3.6.2（MIT）：https://github.com/prettier/prettier 。构建时用 esbuild（MIT）打包页面：https://github.com/evanw/esbuild ，它不随扩展运行。
+
+窗口、主题与剪贴板由 MyPaste 宿主提供：https://github.com/mypaste 。
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
